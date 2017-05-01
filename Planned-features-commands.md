@@ -1,5 +1,3 @@
-Planned features/commands:
-
 .bal/.balance - returns current balance.
 
 .ban - swing that ban hammer! (mod command)
